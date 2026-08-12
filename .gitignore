@@ -1,0 +1,26 @@
+# Proprietary / generated artifacts
+*.opk
+*.bak
+*.preprobe
+*.fleafix.bak
+desktop.js
+in_game.js
+bazaar_fix_debug.log
+
+# Release outputs
+release/*.zip
+release/*.sha256
+
+# Temp / caches
+.tmp/
+temp/
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Overwolf caches (if ever copied locally)
+PackagesCache/

@@ -1,0 +1,38 @@
+{
+  "packageVersion": "1",
+  "extensionId": "fnnjifdjkpmdammelodcpfildlfobmoicbclpofl",
+  "extensionName": "Tarkov Bazaar",
+  "supportedVersions": ["0.10.6"],
+  "backupSuffix": ".fleafix.bak",
+  "logFileName": "bazaar_fix_debug.log",
+  "overwolfLauncherPaths": [
+    "${ProgramFiles(x86)}\\Overwolf\\OverwolfLauncher.exe",
+    "${ProgramFiles}\\Overwolf\\OverwolfLauncher.exe"
+  ],
+  "files": {
+    "js/desktop.js": {
+      "relativePath": "js\\desktop.js",
+      "originalSize": 7297957,
+      "originalSha256": "B97DDA4B354985B5C4AA68F6FDED9232ED0297360C83D0DA8F6A72CD46A93274",
+      "marketPriceAnchor": "const w=t[t.length-1],x=",
+      "patchContextBefore": "null==w?void 0:w.priceMin)&&void 0!==n?n:f(e.lastLowPrice))&&void 0!==r?r:",
+      "patchContextAfter": "&&void 0!==o?o:f(e.marketPrice))&&void 0!==a?a:f(e.priceMin))&&void 0!==i?i:f(e.price))&&void 0!==l?l:null,S=null!==(v=null!==(y=null!==(m=null!==(s=null!==(c=null==w?void 0:w.price)&&void 0!==c?c:f(e.suggestedPrice))&&void 0!==s?s:f(e.price))&&void 0!==m?m:f(e.avg24hPrice))&&void 0!==y?y:x)",
+      "searchOriginal": "f(e.avg24hPrice))&&void 0!==o?o:f(e.marketPrice)",
+      "replacePatched": "(null!=f(e.avg24hPrice)?f(e.avg24hPrice):f(((((e.sellFor||[]).find((e=>e&&e.vendor&&\"string\"==typeof e.vendor.name&&\"fleamarket\"===e.vendor.name.toLowerCase().replace(/\\s/g,\"\"))))||{}).price))))&&void 0!==o?o:f(e.marketPrice)",
+      "patchMarker": "null!=f(e.avg24hPrice)?f(e.avg24hPrice):f(((((e.sellFor||[]).find((e=>e&&e.vendor&&\"string\"==typeof e.vendor.name&&\"fleamarket\"",
+      "suggestedPriceGuard": "f(e.suggestedPrice))&&void 0!==s?s:f(e.price))&&void 0!==m?m:f(e.avg24hPrice))&&void 0!==y?y:x)"
+    },
+    "js/in_game.js": {
+      "relativePath": "js\\in_game.js",
+      "originalSize": 34605686,
+      "originalSha256": "18C7D57147D328441C7EBF7DAD1AA788562CEAA4F63EA50597534E927761D452",
+      "marketPriceAnchor": "const h=I[I.length-1],M=",
+      "patchContextBefore": "null==h?void 0:h.priceMin)&&void 0!==g?g:G(A.lastLowPrice))&&void 0!==C?C:",
+      "patchContextAfter": "&&void 0!==B?B:G(A.marketPrice))&&void 0!==Q?Q:G(A.priceMin))&&void 0!==E?E:G(A.price))&&void 0!==i?i:null,c=null!==(y=null!==(s=null!==(a=null!==(w=null!==(o=null==h?void 0:h.price)&&void 0!==o?o:G(A.suggestedPrice))&&void 0!==w?w:G(A.price))&&void 0!==a?a:G(A.avg24hPrice))&&void 0!==s?s:M)",
+      "searchOriginal": "G(A.avg24hPrice))&&void 0!==B?B:G(A.marketPrice)",
+      "replacePatched": "(null!=G(A.avg24hPrice)?G(A.avg24hPrice):G(((((A.sellFor||[]).find((A=>A&&A.vendor&&\"string\"==typeof A.vendor.name&&\"fleamarket\"===A.vendor.name.toLowerCase().replace(/\\s/g,\"\"))))||{}).price))))&&void 0!==B?B:G(A.marketPrice)",
+      "patchMarker": "null!=G(A.avg24hPrice)?G(A.avg24hPrice):G(((((A.sellFor||[]).find((A=>A&&A.vendor&&\"string\"==typeof A.vendor.name&&\"fleamarket\"",
+      "suggestedPriceGuard": "G(A.suggestedPrice))&&void 0!==w?w:G(A.price))&&void 0!==a?a:G(A.avg24hPrice))&&void 0!==s?s:M)"
+    }
+  }
+}
